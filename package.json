@@ -1,0 +1,23 @@
+{
+  "name": "passes",
+  "version": "1.0.0",
+  "description": "Create and manage digital passes (event, boarding, membership, loyalty) with QR codes.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "passes",
+    "wallet",
+    "tickets",
+    "qrcode"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "qrcode": "^1.5.4"
+  }
+}

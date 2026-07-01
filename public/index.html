@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Passes</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>🎟️ Passes</h1>
+      <p class="tagline">Create and manage your digital passes</p>
+    </header>
+
+    <main class="layout">
+      <section class="panel">
+        <h2>New pass</h2>
+        <form id="pass-form" autocomplete="off">
+          <label>
+            Type
+            <select name="type" id="type" required></select>
+          </label>
+          <label>
+            Title
+            <input name="title" placeholder="Summer Music Festival" required />
+          </label>
+          <label>
+            Holder name
+            <input name="holderName" placeholder="Alex Doe" required />
+          </label>
+          <label>
+            Description
+            <input name="description" placeholder="General admission" />
+          </label>
+          <label>
+            Expires (optional)
+            <input name="expiresAt" type="datetime-local" />
+          </label>
+
+          <fieldset class="fields">
+            <legend>Extra fields</legend>
+            <div id="field-rows"></div>
+            <button type="button" id="add-field" class="ghost">+ Add field</button>
+          </fieldset>
+
+          <button type="submit" class="primary">Create pass</button>
+          <p id="form-error" class="error" role="alert"></p>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2>Your passes <span id="count" class="count"></span></h2>
+        <div id="passes" class="passes"></div>
+        <p id="empty" class="empty">No passes yet — create one on the left.</p>
+      </section>
+    </main>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
